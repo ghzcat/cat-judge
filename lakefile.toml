@@ -1,0 +1,12 @@
+# The $GHZ cat's verdict rule, proven in Lean 4 and compiled to a Solana program with lean-svm.
+name = "cat-judge"
+version = "0.1.0"
+defaultTargets = ["CatJudge"]
+
+[[require]]
+name = "lean-svm"
+git = "https://github.com/aeyakovenko/lean-svm"
+rev = "d9168d589370fbd0132742c09760c6ca5aff9266"
+
+[[lean_lib]]
+name = "CatJudge"

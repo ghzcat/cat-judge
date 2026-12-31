@@ -1,0 +1,6 @@
+.lake/
+tests/target/
+keys/
+*-keys/
+*.env
+github.txt

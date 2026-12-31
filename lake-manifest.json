@@ -1,0 +1,16 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/aeyakovenko/lean-svm",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "d9168d589370fbd0132742c09760c6ca5aff9266",
+   "name": "«lean-svm»",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "d9168d589370fbd0132742c09760c6ca5aff9266",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "«cat-judge»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
